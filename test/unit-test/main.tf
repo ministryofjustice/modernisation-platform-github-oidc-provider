@@ -12,7 +12,7 @@ module "module_test" {
   create_github_oidc_provider = false
 }
 
-#trivy:ignore:AVD-AWS-0345
+
 data "aws_iam_policy_document" "extra_permissions" {
   #checkov:skip=CKV_AWS_107
   #checkov:skip=CKV_AWS_108
